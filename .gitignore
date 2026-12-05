@@ -1,8 +1,6 @@
 example1
-*.dSYM/
-.DS_Store
-.vscode/
 example2
 *.dSYM/
 .DS_Store
 .vscode/
+
