@@ -6,7 +6,7 @@ int main(){
     cout<<"Enter the number of terms you want in Fibonacci series: ";
     cin>>n;
     cout<<"Fibonacci Series ";
-//display the first two terms
+//prints the first two terms
     for(int j=1;j<=n;j++){
         if(j==1){
             cout<<t1<<" ";
