@@ -6,6 +6,7 @@ example5
 example5while
 example6
 example4another
+example7
 *.dSYM/
 .DS_Store
 .vscode/
